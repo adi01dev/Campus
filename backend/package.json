@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "main": "dist/index.js",
   "scripts": {
-    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
-    "build": "tsc",
-    "start": "node dist/index.js",
+    "dev": "node init && ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/index.js",
     "seed": "ts-node src/seed.ts"
   },
   "dependencies": {
@@ -17,6 +17,7 @@
     "jsonwebtoken": "^9.0.0",
     "mongoose": "^7.0.0",
     "multer": "^2.0.2",
+    "multer-gridfs-storage": "^5.0.2",
     "nodemailer": "^7.0.10",
     "uuid": "^9.0.0"
   },
